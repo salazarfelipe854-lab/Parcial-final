@@ -1,0 +1,16 @@
+# Compilados
+target/
+*.class
+
+# Base de datos local (se crea sola con database/nomina.sql)
+*.db
+*.db-journal
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+.settings/
+.project
+.classpath
